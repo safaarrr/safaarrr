@@ -1,14 +1,19 @@
 <div align="center">
 
-<a href="https://safar-portfolio-safars-projects-4b81582d.vercel.app"><img src="assets/safar-profile.svg" width="100%" alt="Safar — introduction, selected work, technology and current interests" /></a>
+<a href="https://safar-portfolio-pi.vercel.app"><img src="assets/safar-profile.svg" width="100%" alt="Safar — introduction, selected work, technology and current interests" /></a>
 
 <br/>
 
-<a href="https://safar-portfolio-safars-projects-4b81582d.vercel.app">VISIT MY INTERACTIVE PORTFOLIO ↗</a>
+<a href="https://safar-portfolio-pi.vercel.app">✦ &nbsp; VISIT MY PORTFOLIO WEBSITE ↗</a>
 &nbsp;&nbsp; / &nbsp;&nbsp;
 <a href="https://github.com/safaarrr/urbansync">EXPLORE URBAN SYNC ↗</a>
 &nbsp;&nbsp; / &nbsp;&nbsp;
 <a href="https://github.com/safaarrr">GITHUB PROFILE ↗</a>
+
+<br/>
+<br/>
+
+<sub>COMPUTER SCIENCE · SOFTWARE · CLOUD · AI · CYBERSECURITY</sub>
 
 </div>
 
