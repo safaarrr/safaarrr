@@ -18,6 +18,10 @@
   <img src="assets/portfolio-link.svg" width="100%" alt="Click to view my portfolio" />
 </a>
 
+<a href="https://www.instagram.com/safxr._/">
+  <img src="assets/instagram-link.svg" width="100%" alt="Instagram: @safxr._" />
+</a>
+
 <br/><br/>
 
 <a href="https://github.com/safaarrr/urbansync">URBAN SYNC</a>
