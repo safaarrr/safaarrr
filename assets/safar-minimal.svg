@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-labelledby="title desc">
+<title id="title">Safar — Portfolio</title>
+<desc id="desc">Minimal dark banner with Safar's name and a violet accent.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#0B0A10"/><stop offset="1" stop-color="#171321"/>
+  </linearGradient>
+  <linearGradient id="violet" x1="0" y1="0" x2="1" y2="0">
+    <stop stop-color="#C4A7FF"/><stop offset="1" stop-color="#7651B5"/>
+  </linearGradient>
+</defs>
+<rect width="1200" height="220" rx="16" fill="url(#bg)"/>
+<text x="72" y="112" fill="#F7F3FC" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="700" letter-spacing="-2">SAFAR</text>
+<rect x="76" y="137" width="46" height="3" rx="2" fill="url(#violet)"/>
+<text x="76" y="174" fill="#B9B0C8" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="2.5">DEVELOPER · BUILDER · STUDENT</text>
+<circle cx="1070" cy="110" r="55" fill="none" stroke="#A78BFA" stroke-opacity=".18"/>
+<circle cx="1070" cy="110" r="35" fill="none" stroke="#A78BFA" stroke-opacity=".35"/>
+<ellipse cx="1070" cy="110" rx="70" ry="25" fill="none" stroke="url(#violet)" stroke-opacity=".8" transform="rotate(-30 1070 110)"/>
+<circle cx="1070" cy="110" r="4" fill="#D8C5FF"/>
+</svg>
