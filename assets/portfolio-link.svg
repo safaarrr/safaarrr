@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="104" viewBox="0 0 1200 104" role="img" aria-labelledby="title desc">
+<title id="title">Click to view my portfolio</title>
+<desc id="desc">Minimal outlined portfolio link in violet on a dark background.</desc>
+<rect x="1" y="1" width="1198" height="102" rx="12" fill="#100E16" stroke="#7651B5" stroke-opacity=".65"/>
+<text x="600" y="61" text-anchor="middle" fill="#D8C5FF" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" letter-spacing="3">CLICK TO VIEW MY PORTFOLIO</text>
+<path d="M858 43h20v20M878 43l-24 24" fill="none" stroke="#C4A7FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
