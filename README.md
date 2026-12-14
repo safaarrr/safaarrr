@@ -14,7 +14,9 @@
 
 <br/>
 
-<a href="https://safar-portfolio-pi.vercel.app"><strong>↗ CLICK TO VIEW MY PORTFOLIO</strong></a>
+<a href="https://safar-portfolio-pi.vercel.app">
+  <img src="assets/portfolio-link.svg" width="100%" alt="Click to view my portfolio" />
+</a>
 
 <br/><br/>
 
