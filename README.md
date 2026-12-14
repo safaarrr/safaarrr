@@ -9,7 +9,7 @@
 <br/>
 
 <a href="https://safar-portfolio-pi.vercel.app">
-  <img src="assets/safar-profile.svg" width="100%" alt="Click to view Safar's portfolio website" />
+  <img src="assets/safar-minimal.svg" width="100%" alt="Click to view Safar's portfolio website" />
 </a>
 
 <br/>
