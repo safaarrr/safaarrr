@@ -15,8 +15,6 @@
 <a href="https://github.com/safaarrr/urbansync">URBAN SYNC ↗</a>
 &nbsp;&nbsp; / &nbsp;&nbsp;
 <a href="https://github.com/safaarrr">GITHUB ↗</a>
-&nbsp;&nbsp; / &nbsp;&nbsp;
-<a href="https://www.linkedin.com/">CONNECT ↗</a>
 
 <br/><br/>
 
